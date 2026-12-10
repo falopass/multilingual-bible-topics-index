@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multilingual Bible Topics &amp; Occasions Index (168 Topics, 10 Languages) — Open MIT Dataset</title>
+  <meta name="description" content="Open JSON and CSV taxonomy of 168 curated Bible verse topics across 10 languages with English/Spanish labels and scripture reference counts." />
+  <link rel="canonical" href="https://falopass.github.io/multilingual-bible-topics-index/" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Multilingual Bible Topics & Occasions Index (168 Topics, 10 Languages)",
+  "description": "Open JSON and CSV taxonomy of 168 curated Bible verse topics across 10 languages with English/Spanish labels and scripture reference counts.",
+  "url": "https://falopass.github.io/multilingual-bible-topics-index/",
+  "license": "https://opensource.org/licenses/MIT",
+  "spatialCoverage": "Global (10 Languages)",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://falopass.github.io/multilingual-bible-topics-index/data/bible-topics-index.csv"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://falopass.github.io/multilingual-bible-topics-index/data/bible-topics-index.json"
+    }
+  ],
+  "isBasedOn": [
+    "https://amenverso.com/"
+  ]
+}
+  </script>
+  <style>
+    :root { --bg:#f7f8fa; --card:#ffffff; --ink:#13202c; --muted:#4b5b6b; --border:#dce3ea; --accent:#7e22ce; --soft:#eef4ff; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:960px; margin:0 auto; padding:28px 18px 56px; }
+    .badge { display:inline-block; background:var(--soft); color:var(--accent); font-weight:700; font-size:12px; padding:4px 10px; border-radius:999px; letter-spacing:.03em; }
+    h1 { margin:10px 0 8px; font-size:clamp(1.55rem,3.3vw,2.1rem); line-height:1.2; }
+    .lead { margin:0; color:var(--muted); max-width:74ch; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; }
+    .btn { display:inline-block; padding:9px 14px; border-radius:8px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--border); background:var(--card); color:var(--ink); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin:20px 0; }
+    .kpi { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+    .kpi strong { display:block; font-size:1.35rem; color:var(--accent); }
+    .kpi span { font-size:12px; color:var(--muted); }
+    section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+    h2 { margin:0 0 10px; font-size:1.12rem; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { font-size:11.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); }
+    tr:last-child td { border-bottom:none; }
+    code { background:var(--bg); padding:2px 6px; border-radius:5px; font-size:13px; }
+    footer { font-size:13px; color:var(--muted); margin-top:24px; }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Open Data · MIT License · Updated 2026-12-10</span>
+      <h1>Multilingual Bible Topics &amp; Occasions Index (168 Topics, 10 Languages)</h1>
+      <p class="lead">Open JSON and CSV taxonomy of 168 curated Bible verse topics across 10 languages with English/Spanish labels and scripture reference counts.</p>
+      <div class="actions">
+        <a class="btn primary" href="data/bible-topics-index.csv">Download bible-topics-index.csv (14.0 KB)</a>
+        <a class="btn primary" href="data/bible-topics-index.json">Download bible-topics-index.json (114.2 KB)</a>
+        <a class="btn" href="https://amenverso.com/">Open Interactive Resource (AmenVerso)</a>
+        <a class="btn" href="https://github.com/falopass/multilingual-bible-topics-index">GitHub Repository</a>
+        <a class="btn" href="https://falopass.github.io/">All Open Datasets</a>
+      </div>
+    </header>
+
+    <div class="kpis">
+      <div class="kpi"><strong>168</strong><span>Rows in primary CSV table</span></div>
+      <div class="kpi"><strong>2</strong><span>Machine-readable files (JSON/CSV)</span></div>
+      <div class="kpi"><strong>MIT</strong><span>Open reuse license</span></div>
+      <div class="kpi"><strong>Global (10 Languages)</strong><span>Geographic scope</span></div>
+    </div>
+
+    <section>
+      <h2>Dataset Preview</h2>
+      <p class="lead" style="margin-bottom:12px;">Showing first 25 of 168 rows from <code>data/bible-topics-index.csv</code>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>id</th><th>name_en</th><th>name_es</th><th>languages_count</th><th>reference_count</th><th>sample_refs</th></tr></thead>
+          <tbody>
+          <tr><td>anxiety</td><td>Anxiety</td><td>Ansiedad</td><td>10</td><td>23</td><td>PHP.4.6;1PE.5.7;JHN.14.27;2TI.1.7;PSA.55.22</td></tr>
+          <tr><td>fear</td><td>Fear</td><td>Miedo</td><td>10</td><td>19</td><td>ISA.41.10;2TI.1.7;1JN.4.18;PSA.34.4;JOS.1.9</td></tr>
+          <tr><td>strength</td><td>Strength</td><td>Fortaleza</td><td>10</td><td>24</td><td>PHP.4.13;ISA.41.10;ISA.40.31;EPH.6.10;PSA.73.26</td></tr>
+          <tr><td>healing</td><td>Healing</td><td>Sanidad</td><td>10</td><td>22</td><td>JER.17.14;1PE.2.24;ISA.41.10;ISA.53.5;JER.33.6</td></tr>
+          <tr><td>sickness</td><td>Illness</td><td>Enfermos</td><td>10</td><td>22</td><td>3JN.1.2;ROM.5.3;JAS.5.14;1PE.2.24;PSA.41.3</td></tr>
+          <tr><td>grief</td><td>Grief</td><td>Duelo</td><td>10</td><td>20</td><td>MAT.5.4;REV.21.4;PSA.147.3;PSA.34.18;1PE.5.7</td></tr>
+          <tr><td>comfort</td><td>Comfort</td><td>Consuelo</td><td>10</td><td>24</td><td>PSA.23.4;MAT.11.28;PSA.119.76;MAT.5.4;PSA.119.50</td></tr>
+          <tr><td>loneliness</td><td>Loneliness</td><td>Soledad</td><td>10</td><td>24</td><td>ISA.41.10;PSA.27.10;MAT.28.20;DEU.31.6;1PE.5.7</td></tr>
+          <tr><td>sadness</td><td>Sadness</td><td>Tristeza</td><td>10</td><td>20</td><td>PSA.34.18;JHN.14.1;PSA.55.22;1PE.5.7;JER.29.11</td></tr>
+          <tr><td>stress</td><td>Stress</td><td>Estrés</td><td>10</td><td>22</td><td>PHP.4.6;JHN.14.27;PSA.55.22;PRO.12.25;PSA.118.5</td></tr>
+          <tr><td>waiting</td><td>Waiting</td><td>Espera</td><td>10</td><td>23</td><td>ISA.40.31;LAM.3.25;PSA.27.13;ISA.30.18;PRO.3.5</td></tr>
+          <tr><td>perseverance</td><td>Perseverance</td><td>Perseverancia</td><td>10</td><td>24</td><td>JAS.1.12;GAL.6.9;ROM.5.3;JAS.1.2;HEB.12.1</td></tr>
+          <tr><td>rest</td><td>Rest</td><td>Descanso</td><td>10</td><td>23</td><td>PSA.4.8;MAT.11.28;PSA.127.2;EXO.33.14;MRK.6.31</td></tr>
+          <tr><td>sleep</td><td>Sleep</td><td>Sueño tranquilo</td><td>10</td><td>18</td><td>PRO.3.24;PSA.4.8;PSA.127.2;PSA.3.5;MAT.8.24</td></tr>
+          <tr><td>suffering</td><td>Suffering</td><td>Sufrimiento</td><td>10</td><td>24</td><td>1PE.5.10;ROM.8.18;ROM.5.3;JAS.1.2;PSA.34.19</td></tr>
+          <tr><td>trials</td><td>Trials</td><td>Pruebas</td><td>10</td><td>23</td><td>JAS.1.2;ROM.5.3;JAS.1.12;1PE.4.12;JHN.16.33</td></tr>
+          <tr><td>encouragement</td><td>Encouragement</td><td>Ánimo</td><td>10</td><td>24</td><td>JOS.1.9;JHN.16.33;2TI.1.7;ROM.15.13;1TH.5.11</td></tr>
+          <tr><td>hope</td><td>Hope</td><td>Esperanza</td><td>10</td><td>25</td><td>ROM.15.13;JER.29.11;ISA.40.31;HEB.11.1;ROM.12.12</td></tr>
+          <tr><td>peace</td><td>Peace</td><td>Paz</td><td>10</td><td>25</td><td>JHN.16.33;2TH.3.16;ISA.26.3;MAT.5.9;JHN.14.27</td></tr>
+          <tr><td>love</td><td>Love</td><td>Amor</td><td>10</td><td>24</td><td>1CO.13.4;1CO.16.14;JHN.3.16;GAL.5.13;1JN.4.8</td></tr>
+          <tr><td>faith</td><td>Faith</td><td>Fe</td><td>10</td><td>23</td><td>HEB.11.6;MAT.21.22;ROM.10.17;HEB.11.1;MRK.11.22</td></tr>
+          <tr><td>trust</td><td>Trust in God</td><td>Confianza en Dios</td><td>10</td><td>24</td><td>PRO.3.5;PSA.37.4;ROM.8.28;PSA.9.10;PSA.28.7</td></tr>
+          <tr><td>faithfulness</td><td>Faithfulness</td><td>Fidelidad</td><td>10</td><td>24</td><td>PRO.28.20;LUK.16.10;2TI.2.13;1JN.1.9;LAM.3.22</td></tr>
+          <tr><td>grace</td><td>Grace</td><td>Gracia</td><td>10</td><td>22</td><td>EPH.2.8;2CO.12.9;ROM.6.14;ROM.11.6;JAS.4.6</td></tr>
+          <tr><td>mercy</td><td>Mercy</td><td>Misericordia</td><td>10</td><td>23</td><td>LUK.6.36;JAS.2.13;MAT.5.7;HEB.4.16;MAT.9.13</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interactive Explorer &amp; Attribution</h2>
+      <p>
+        This open dataset accompanies <a href="https://amenverso.com/">AmenVerso (amenverso.com)</a>,
+        where the complete interactive calculator or map is updated continuously without login walls.
+        Run <code>python3 scripts/inspect_dataset.py</code> locally to validate every file in <code>data/</code>.
+      </p>
+    </section>
+
+    <footer>
+      Published under the MIT License · Source: <a href="https://amenverso.com/">amenverso.com</a> ·
+      <a href="https://falopass.github.io/">Open Data Catalog</a>
+    </footer>
+  </main>
+</body>
+</html>
